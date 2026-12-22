@@ -1,0 +1,129 @@
+{
+  "source_site": "Mallflare",
+  "source_url": "https://mallflare.com/",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-18",
+  "verified_date": "2026-12-22",
+  "catalog_totals": {
+    "active_category_hubs": 547,
+    "total_listed_skus": 56645,
+    "exported_hubs_count": 250
+  },
+  "sampled_sku_logistics_cohort": {
+    "sample_size": 1000,
+    "category": "Metal Signs & Wall Plaques",
+    "us_origin_count": 1000,
+    "free_shipping_count": 998,
+    "weight_kg_min": 0.05,
+    "weight_kg_median": 0.1,
+    "weight_kg_p90": 0.15,
+    "weight_kg_max": 1.34
+  },
+  "top_live_category_hubs": [
+    {
+      "category_key": "wall-signs-plaques",
+      "category_name": "Metal Signs & Wall Plaques",
+      "listed_product_count": 1948,
+      "monthly_search_demand": 65450,
+      "url": "https://mallflare.com/mallflare-hub-wall-signs-plaques-460dbbe5d9"
+    },
+    {
+      "category_key": "patio-furniture",
+      "category_name": "Patio Furniture",
+      "listed_product_count": 1750,
+      "monthly_search_demand": 2404430,
+      "url": "https://mallflare.com/mallflare-hub-patio-furniture-5bbd6a05ad"
+    },
+    {
+      "category_key": "christmas-decorations",
+      "category_name": "Christmas Decorations",
+      "listed_product_count": 1549,
+      "monthly_search_demand": 1492270,
+      "url": "https://mallflare.com/mallflare-hub-christmas-decorations-5c6252cdcf"
+    },
+    {
+      "category_key": "womens-clothing",
+      "category_name": "Women's Clothing",
+      "listed_product_count": 1442,
+      "monthly_search_demand": 1200420,
+      "url": "https://mallflare.com/mallflare-hub-womens-clothing-af5579b60b"
+    },
+    {
+      "category_key": "car-suspension-steering-brakes",
+      "category_name": "Suspension, Steering & Brake Parts",
+      "listed_product_count": 1273,
+      "monthly_search_demand": 1151240,
+      "url": "https://mallflare.com/mallflare-hub-car-suspension-steering-brakes-b0558b9022"
+    },
+    {
+      "category_key": "car-engine-exhaust-parts",
+      "category_name": "Engine, Exhaust & Fuel System Parts",
+      "listed_product_count": 1185,
+      "monthly_search_demand": 1916930,
+      "url": "https://mallflare.com/mallflare-hub-car-engine-exhaust-parts-a971b73e78"
+    },
+    {
+      "category_key": "paper-laundry-cleaning",
+      "category_name": "Household Cleaning & Paper Supplies",
+      "listed_product_count": 1163,
+      "monthly_search_demand": 1307950,
+      "url": "https://mallflare.com/mallflare-hub-paper-laundry-cleaning-831a009e53"
+    },
+    {
+      "category_key": "ride-on-toys",
+      "category_name": "Ride-On Toys",
+      "listed_product_count": 1082,
+      "monthly_search_demand": 846000,
+      "url": "https://mallflare.com/mallflare-hub-ride-on-toys-5f19b041b1"
+    },
+    {
+      "category_key": "home-storage-organization",
+      "category_name": "Home Storage & Organization",
+      "listed_product_count": 1077,
+      "monthly_search_demand": 576420,
+      "url": "https://mallflare.com/mallflare-hub-home-storage-organization-bfb09ae4d8"
+    },
+    {
+      "category_key": "desks-office-chairs-filing-furniture",
+      "category_name": "Desks, Office Chairs & Filing Furniture",
+      "listed_product_count": 986,
+      "monthly_search_demand": 1193010,
+      "url": "https://mallflare.com/mallflare-hub-desks-office-chairs-filing-furniture-a0587927f6"
+    },
+    {
+      "category_key": "coffee-side-living-room-tables",
+      "category_name": "Coffee, Side & Living Room Tables",
+      "listed_product_count": 923,
+      "monthly_search_demand": 787250,
+      "url": "https://mallflare.com/mallflare-hub-coffee-side-living-room-tables-81afe8a390"
+    },
+    {
+      "category_key": "outdoor-structures-shade-awnings",
+      "category_name": "Outdoor Structures, Shade & Awnings",
+      "listed_product_count": 896,
+      "monthly_search_demand": 1187960,
+      "url": "https://mallflare.com/mallflare-hub-outdoor-structures-shade-awnings-adbbac1ca8"
+    },
+    {
+      "category_key": "raised-garden-beds-planters",
+      "category_name": "Raised Garden Beds & Planters",
+      "listed_product_count": 823,
+      "monthly_search_demand": 593480,
+      "url": "https://mallflare.com/mallflare-hub-raised-garden-beds-planters-17d6041d29"
+    },
+    {
+      "category_key": "cabinets-sideboards-tv-stands",
+      "category_name": "Cabinets, Sideboards & TV Stands",
+      "listed_product_count": 812,
+      "monthly_search_demand": 1402320,
+      "url": "https://mallflare.com/mallflare-hub-cabinets-sideboards-tv-stands-b165bb0551"
+    },
+    {
+      "category_key": "outdoor-lighting-decor",
+      "category_name": "Outdoor Lighting & Decor",
+      "listed_product_count": 712,
+      "monthly_search_demand": 693390,
+      "url": "https://mallflare.com/mallflare-hub-outdoor-lighting-decor-3bbebf1fa5"
+    }
+  ]
+}
